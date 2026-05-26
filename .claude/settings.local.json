@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(du -sh /Users/fendypradana/Library/Application Support/Arc/*)",
+      "Bash(go build:*)",
+      "Bash(./clean-mac -dry-run browser)",
+      "Bash(printf \"q\\\\n\")",
+      "Bash(./clean-mac --start)",
+      "Bash(sudo ls:*)"
+    ]
+  }
+}

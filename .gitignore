@@ -1,0 +1,8 @@
+*.swp
+*.swo
+*~
+.DS_Store
+/.idea/
+/clean-mac
+/bin/
+/dist/
